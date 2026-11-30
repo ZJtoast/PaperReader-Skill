@@ -12,14 +12,19 @@ Place source and version information with the relevant figure, citation, or shor
 
 Make each occurrence of a recognized term clickable in editable report text, including headings, lists, tables, and captions. Cover abbreviations, datasets, benchmarks, models, metrics, methods, mechanisms, systems, and important cited papers. Map full names, abbreviations, case variants, and aliases to the same record. Distinguish different meanings by context. Keep formulas, code, external links, and source images intact. Use the editable caption for key terms in an image. Use one control per passage and avoid nested buttons.
 
-Open a collapsed card at the point of reading. Include the name, official expansion if one exists, category, short meaning, role in this paper, and a verifiable source. For names without a formal expansion, give their documented origin where relevant. Write definitions in the report language. Keep the argument in the main text and background in the cards.
+Open a collapsed card at the point of reading. Use the term or cited paper's title as the heading and keep the category when helpful. If an abbreviation has a verified official full name, include it next to the name. Omit standalone expansion, naming-origin, and source rows, including placeholders for missing expansions. Put citation links in the surrounding report where the claim or work is discussed.
 
-| Card | Details needed at the point of use |
+The body has two sections, in this order. Use these labels in Chinese and the corresponding labels in English.
+
+- **含义 / Meaning.** Explain the term in plain language. Give enough detail for a first-time reader to say what it acts on, how it works or is measured, and what it produces or describes. Choose the details that matter for the type of term. If a decision still feels abstract, show a short example with a specific input and outcome. Keep enough detail to make the meaning usable in both report editions.
+- **在本文中的作用 / Role in this paper.** Explain where the authors use it, what they do with it, and what part of the method, comparison, or result it helps the reader understand.
+
+| Card | Concrete details for the meaning |
 | --- | --- |
-| Dataset or benchmark | Data source, sample content and unit, task, and how the authors use it. Keep result-sensitive settings in Evaluation. For example, in a StreamingLLM report, the PG19 card should identify Project Gutenberg books published before 1919, the long-text language-modeling task, and the authors' use of the test set to construct a continuous stream. |
-| Metric | What it measures, unit, preferred direction, and aggregation. |
-| Method, mechanism, or system | What it operates on, what it does, and its relation to this paper. |
-| Important cited paper | Full English title, verified publication venue and year or documented preprint status, brief summary, relevance to the method, baseline, or evaluation, and source link. Disambiguate similarly named papers and software. |
+| Dataset or benchmark | Where the data comes from, what one sample contains, the unit, the task, and what the benchmark evaluates. Put result-sensitive settings in Evaluation. |
+| Metric | The quantity it measures, how it is computed or aggregated, the unit, and how to interpret a larger or smaller value. |
+| Method, mechanism, model, or system | The input or object it acts on, the main operation or decision rule, and the result. Include an important condition when it changes the behavior. |
+| Important cited paper | Its problem, main idea, and the specific result or contribution being cited. Give verified publication details in the report citation. Disambiguate similarly named papers and software. |
 
 Check facts against the original paper, official dataset card, project documentation, or originating publication. Check publication status against proceedings or the publisher. Distinguish main conferences, workshops, journals, technical reports, and preprints. Embed the card content locally. Use keyboard-focusable triggers, toggle on a second click, provide a close control, and support Escape. Keep the page free of a permanent glossary or global toolbar.
 
@@ -44,7 +49,7 @@ Provide a print stylesheet that keeps text, captions, sources, figures, and form
 ## Offline and visual checks
 
 - Open the finished file in a desktop browser engine with networking disabled. Check text, every image's decoding and intrinsic size, and locally available definitions and paper summaries.
-- Check term coverage across the entire editable report, including repeated occurrences and aliases. Verify card contents, keyboard focus, opening and closing, Escape, and the image viewer.
+- Check term coverage across the entire editable report, including repeated occurrences and aliases. Verify that each card uses the two section labels, explains the term in concrete terms, identifies the authors' use, and omits standalone expansion and source rows. Check keyboard focus, opening and closing, Escape, and the image viewer.
 - Inspect every MathML element for parsing errors, empty expressions, leftover LaTeX or dollar delimiters, and abnormal dimensions. View representative screenshots of fractions, matrices, long subscripts, wide equations, and table math.
 - Inspect all source crop previews, then view complex figures, complete algorithm boxes, and long tables in the rendered page. Check desktop overflow and print preview. Confirm that the report has no leftover navigation panels, metadata banners, or image placeholders.
 - Record structural checks and visual checks separately outside the delivery folder. Correct failures before delivery.
