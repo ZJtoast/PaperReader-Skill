@@ -16,7 +16,7 @@ Follow the main components or stages, usually in three to five subsections. Give
 
 Condense auxiliary derivations, expanded matrices, element-by-element calculations, repeated examples, and line-by-line code discussion. Where a choice or data movement is hard to see, include a short example with checkable inputs and output, identified as illustrative. Keep preconditions, state dependencies, and correctness limits such as when an index becomes available or which history a cache loses.
 
-For a numbered algorithm, include the whole original box and summarize its stages and selection criteria. If the paper has no algorithm box, use its method figure and procedural description. Cite the section for unnumbered expressions. Keep source formulas, explanatory expressions, examples, and verified implementation behavior distinguishable. Add implementation claims only when the relevant artifact supports them.
+For a numbered algorithm, include the whole original box and summarize its stages and selection criteria. If the paper has no algorithm box, use its method figure and procedural description. Apply the shared pseudocode layout rules to any explanatory algorithm block that the simple edition needs. Cite the section for unnumbered expressions. Keep source formulas, explanatory expressions, examples, and verified implementation behavior distinguishable. Add implementation claims only when the relevant artifact supports them.
 
 ## Edition checks
 

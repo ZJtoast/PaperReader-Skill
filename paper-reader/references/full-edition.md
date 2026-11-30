@@ -14,7 +14,7 @@ Describe each stage in execution order. Identify its inputs and outputs, give sy
 
 Give all inputs and intermediate values needed to reproduce a worked example. Distinguish formulas and algorithms in the paper, your own derivations, hand calculations, author-code behavior, and measured results. Keep original equation and algorithm numbers. For unnumbered expressions, cite the section.
 
-Include each numbered algorithm needed for the explanation as a complete crop with its title, inputs, outputs, and line numbers where present. If the paper has no algorithm box, say so and use its method figures and prose. Label explanatory pseudocode as reconstructed from the paper. Annotate every nonblank operation in the report language with the state it reads, updates, or awaits.
+Include each numbered algorithm needed for the explanation as a complete crop with its title, inputs, outputs, and line numbers where present. If there is no algorithm box, use the relevant original method figure and explain the operations in the text. When explanatory pseudocode is useful within the scope of the request, follow the shared pseudocode layout rules. Use a title that names the procedure, keep any original algorithm numbering with the original, and annotate each operation with the state it reads, updates, or awaits.
 
 For implementation claims, cite the repository, revision, and file. Verify the experiment entry point before connecting a class or kernel to a particular result. Distinguish the paper's artifact and branch from related projects. Explain discrepancies in symbols or parameters where they affect the reader's interpretation.
 

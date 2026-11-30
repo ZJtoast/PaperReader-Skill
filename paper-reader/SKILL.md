@@ -17,4 +17,6 @@ Read the [shared report rules](references/report-format.md) and the guide for th
 
 For every expanded definition card, use two body sections, **Meaning** and **Role in this paper**. In Chinese, label them **含义** and **在本文中的作用**. Keep a verified full name in the heading when useful. Omit separate expansion and source rows. Explain the term through concrete details, then describe how the paper uses it.
 
-Start with the paper's full title, then Overview, Motivation, Method, and Evaluation. Use the reference guides to check source attribution, figures, offline behavior, and actual desktop rendering before delivery.
+Start with the paper's full title. Use the exact English H2 headings **Overview**, **Motivation**, **Method**, and **Evaluation**, in that order, in both editions and all report languages. Write subsection headings as descriptive noun phrases.
+
+Use crops from the paper PDF as the default figures. Use short captions that identify what the reader is looking at, with the original figure number and page link for PDF crops. Render any explanatory pseudocode as a readable algorithm block with typeset math. Use the shared rules to check the actual desktop rendering, including the original figures, pseudocode, and offline behavior.
