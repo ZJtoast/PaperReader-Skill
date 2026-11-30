@@ -9,7 +9,7 @@
 5. When writing in Chinese, do not use obscure, abstract, or AI-sounding words or sentences. Never make the wording more abstract or AI-sounding to meet a length limit.
 6. When writing in Chinese, keep the English terms commonly used in papers, source code, or tools. Avoid forced Chinese translations.
 
-## Explanations, reports, writing, documents, PowerPoint presentations, and web pages
+## Explanations, reports, writing, documents, academic papers, pseudocode, PowerPoint presentations, and web pages
 
 1. Explain things in an ELI5 style. Do not use an AI-like style in explanations, reports, or writing. Avoid rhetorical self-questioning, defensive wording, and repeatedly rebutting misunderstandings that nobody has raised.
 2. When the user asks for rigor, check the concepts, premises, reasoning, and evidence. If omitting a condition or counterexample would change the interpretation, ask the user for confirmation before proceeding.
